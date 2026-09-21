@@ -1,0 +1,22 @@
+{
+  "deck_title": "Offline assembly example",
+  "aspect_ratio": "16:9",
+  "generation_mode": "hybrid_editable_text",
+  "model": "gpt-image-2",
+  "size": "1536x1024",
+  "quality": "high",
+  "visual_output": "examples/offline-demo/visual-proof.pptx",
+  "editable_output": "examples/offline-demo/editable.pptx",
+  "slides": [
+    {
+      "number": 1,
+      "title": "A research figure with editable labels",
+      "role": "example",
+      "takeaway": "The chart remains an image; the title and note are editable text.",
+      "qa_notes": [],
+      "prompt_hash": "72ec357591dd7583",
+      "image_path": "examples/offline-demo/images/slide-01.png",
+      "editable_element_count": 2
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "deck": {
+    "title": "Offline assembly example",
+    "language": "en",
+    "aspect_ratio": "16:9",
+    "generation_mode": "hybrid_editable_text"
+  },
+  "visual_system": {
+    "palette": {
+      "background": "#FFFFFF",
+      "text": "#142A35",
+      "primary": "#0072B2"
+    },
+    "style_name": "research figure with editable labels"
+  },
+  "slides": [
+    {
+      "number": 1,
+      "role": "example",
+      "title": "A research figure with editable labels",
+      "takeaway": "The chart remains an image; the title and note are editable text.",
+      "visual_intent": "Preserve the existing synthetic-data chart and reserve title and footnote areas.",
+      "editable_elements": [
+        {
+          "type": "text",
+          "text": "A research figure with editable labels",
+          "x": 0.7,
+          "y": 0.5,
+          "w": 11.9,
+          "h": 0.7,
+          "font_size": 32,
+          "bold": true,
+          "color": "#142A35"
+        },
+        {
+          "type": "text",
+          "text": "Offline assembly example. Synthetic values and illustrative intervals; no research findings.",
+          "x": 0.7,
+          "y": 6.65,
+          "w": 12,
+          "h": 0.42,
+          "font_size": 16,
+          "color": "#435467"
+        }
+      ]
+    }
+  ]
+}
