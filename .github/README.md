@@ -69,3 +69,8 @@ These links identify the implementation, operating instructions or related proje
 No repository-wide license is declared at the root. This presentation update does not change the terms of code, data or third-party material; confirm permission for the material you want to reuse.
 
 This is the public introduction. Linked project documents remain authoritative for operation, constraints and maintenance. Presentation updated: 2026-09-22.
+
+<!-- storage-location -->
+---
+
+Storage: materials for this project that are not code (data, documents, large files), if any, are kept in the owner's Google Drive at `归档/ai-lab/Super-PPT-with-chatgpt-image-2/`.
